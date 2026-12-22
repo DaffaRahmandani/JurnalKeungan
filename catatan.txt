@@ -1,0 +1,5 @@
+Cetak Voucher : itu di cetak 1 transaksi bukti jurnal , jadi maksudnya 
+                itu di cetak pada tanggal dan no jurnal itu.
+
+Cetak Buku besar : Cetak semua tanngal dan No Jurnalnya atau bisa di bilang semua data itu di cetak 
+                   untuk bukti sebuah transaksi
